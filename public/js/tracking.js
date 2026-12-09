@@ -169,8 +169,9 @@
     }).then(function (res) {
       clearTimeout(timer);
       return res.json().catch(function () { return {}; }).then(function (body) {
-        if (res.status >= 400 && res.status < 500) {
-          // Recusado pelo n8n (dado inválido): não adianta tentar de novo.
+        if (res.status === 400 && body && body.ok === false) {
+          // Recusado pelo nosso fluxo do n8n (dado inválido): não adianta tentar de novo.
+          // Qualquer outro erro (404 de webhook ainda não publicado, 5xx, CORS) vai para a fila.
           var err = new Error((body && body.motivo) || ('http_' + res.status)); err.definitivo = true; throw err;
         }
         if (!res.ok) throw new Error('http_' + res.status);

@@ -95,7 +95,8 @@ export const track = {
       const body = await res.json().catch(() => ({}));
       if (!res.ok || body?.ok !== true) {
         const err = new Error(body?.motivo || `http_${res.status}`) as Error & { definitivo?: boolean };
-        err.definitivo = res.status >= 400 && res.status < 500;
+        // Só a recusa do nosso fluxo (400 + ok:false) é definitiva; 404 de webhook não publicado não é.
+        err.definitivo = res.status === 400 && body?.ok === false;
         throw err;
       }
       return body;

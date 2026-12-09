@@ -2,7 +2,8 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    # A branch claude/intelligent-meitner-1ez5bf é a padrão do repositório hoje (não existe main).
+    branches: [main, claude/intelligent-meitner-1ez5bf]
   workflow_dispatch:
 
 permissions:
