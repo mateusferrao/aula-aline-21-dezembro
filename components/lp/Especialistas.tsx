@@ -4,7 +4,7 @@ import { Titulo } from "@/components/ui/Titulo";
 import { Reveal } from "@/components/ui/Reveal";
 import { withBasePath } from "@/lib/basePath";
 
-// [NEED] fotos e autorização de uso da Dra. Alexandra e da Dra. Carolina. Sem foto, o card mostra as iniciais.
+// Fotos da Dra. Alexandra e da Dra. Carolina enviadas em 09/12. [NEED] confirmar a autorização de uso de imagem das duas.
 // [NEED] confirmar se as duas participam da transmissão ao vivo (a frase final da seção depende disso).
 export const ESPECIALISTAS = [
   {
@@ -17,14 +17,14 @@ export const ESPECIALISTAS = [
   {
     nome: "Dra. Alexandra Alcântara",
     iniciais: "AA",
-    foto: null,
+    foto: "/images/alexandra-alcantara.jpg",
     credencial: "Biomédica, harmonização facial, Santo André (SP). Aluna da pós",
     papel: "Recebeu a paciente mais de 72 horas depois do procedimento e chamou a Aline.",
   },
   {
     nome: "Dra. Carolina Peron",
     iniciais: "CP",
-    foto: null,
+    foto: "/images/carolina-peron.jpg",
     credencial: "CRO 40824. Intercorrências e ultrassonografia, criadora da metodologia SafeClinic®",
     papel: "Veio do Rio de Janeiro com o ultrassom para avaliar a região.",
   },
