@@ -6,30 +6,37 @@ import { AULA } from "@/lib/evento";
 import { withBasePath } from "@/lib/basePath";
 
 const BULLETS = [
-  "Aula ao vivo e fechada para profissionais da estética",
-  "Registros reais da evolução da paciente, dia a dia",
-  "Dossiê do caso por escrito, incluído na inscrição",
-  "O desfecho: se ela conseguiu ir ao casamento",
-  "Tira-dúvidas ao vivo com a Dra. Aline",
+  "Os sinais que fizeram a equipe reconhecer a intercorrência",
+  "O que ainda dá para fazer quando a paciente chega dias depois",
+  "As decisões de cada dia, com os registros reais da evolução",
+  "Dossiê do caso por escrito, para consultar quando precisar",
+  "Tira-dúvidas ao vivo · aula fechada para profissionais da estética",
 ];
 
-// Dobra 1. Pré-headline com a cena, H1 com a pergunta (rascunho da Aline), quem conduziu o caso e o CTA.
+// Dobra 1. Abre na dor da intercorrência (cena com hora marcada + pergunta direta); o caso entra como prova.
 export function Hero() {
   return (
     <section id="hero" data-secao="hero" className="relative overflow-hidden bg-bg pt-10 pb-16 sm:pt-16 sm:pb-24">
       <Container className="grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr]">
         <div>
-          <p className="font-serif text-[15px] tracking-[0.2em] text-wine-ink uppercase">72 horas depois</p>
+          <p className="font-serif text-[15px] tracking-[0.2em] text-wine-ink uppercase">Para quem injeta na face</p>
           <p className="mt-4 max-w-[560px] text-[1.05rem] leading-[1.6] text-fg-soft">
-            Uma paciente com a circulação comprometida, sinais de necrose e apenas sete dias até o casamento da filha.
+            23h14. A paciente de hoje de manhã manda uma foto. O nariz está arroxeado e ela diz que a dor não passa.
           </p>
           <h1 className="mt-5 text-balance font-serif text-[2.3rem] leading-[1.08] font-medium tracking-[-0.015em] text-fg sm:text-[3.25rem]">
-            Se essa paciente chegasse hoje à sua clínica, você saberia <em className="text-wine-ink italic">conduzir o caso?</em>
+            A pele do nariz da sua paciente começou a mudar de cor.{" "}
+            <em className="text-wine-ink italic">Você sabe o que fazer agora?</em>
           </h1>
-          <p className="mt-6 max-w-[580px] text-[1.05rem] leading-[1.65]">
-            Um estudo de caso real de oclusão vascular depois de uma rinomodelação, contado por quem conduziu: a evolução
-            registrada, as decisões de cada dia e o protocolo usado, por escrito.
-          </p>
+          <div className="mt-6 max-w-[580px] space-y-4 text-[1.05rem] leading-[1.65]">
+            <p>
+              Numa oclusão vascular, o tempo joga contra a paciente. Cada hora sem saber o que você está vendo pode ser a
+              diferença entre um susto e uma necrose: uma marca no rosto de quem confiou em você, e no seu nome.
+            </p>
+            <p className="text-fg">
+              No dia 21/12, às 20h, eu abro ao vivo um caso real que chegou tarde demais para o protocolo dos primeiros
+              minutos. Mais de 72 horas depois, já com necrose. E mostro cada decisão até o desfecho.
+            </p>
+          </div>
 
           <ul className="mt-7 flex flex-col gap-2.5">
             {BULLETS.map((b) => (
@@ -42,7 +49,7 @@ export function Hero() {
 
           <p className="mt-8 text-[13px] font-semibold tracking-[0.18em] text-fg uppercase">{AULA.dataLabel}</p>
           <div className="mt-4 flex flex-col gap-3 sm:max-w-[460px]">
-            <Cta posicao="hero">Quero me preparar para essa situação</Cta>
+            <Cta posicao="hero">Quero estar preparada</Cta>
             <p className="text-center text-[13px] text-fg-faint">
               Inscrição única de {AULA.precoLabel} · inscrições até 21/12 às 19h30
             </p>

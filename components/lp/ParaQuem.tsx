@@ -4,12 +4,12 @@ import { Reveal } from "@/components/ui/Reveal";
 
 // "É para você / não é para você" (padrão Facial Academy e NEXTEC), com a regra dos 2 itens.
 const SIM = [
-  "Você faz preenchimento na face, ou vai começar a fazer.",
-  "Já fez curso de intercorrências, mas nunca viu um caso grave do começo ao fim.",
-  "Tem medo de receber uma paciente que já chega com a pele mudando de cor.",
-  "Pode receber paciente de outra profissional e quer saber como conduzir.",
-  "Quer entender o raciocínio por trás das decisões, não só a lista de condutas.",
-  "Prefere estudar uma intercorrência antes de precisar lidar com uma.",
+  "Você injeta na face e sabe que o risco existe, mesmo que ninguém fale dele.",
+  "Já sentiu o estômago gelar com uma mensagem de paciente depois do procedimento.",
+  "Fez curso de intercorrências, mas nunca viu um caso grave do começo ao fim.",
+  "Hoje não saberia dizer o que fazer com uma paciente que chega dias depois.",
+  "Pode receber paciente de outra profissional e não quer travar na hora.",
+  "Prefere estudar uma intercorrência antes de ter uma na sua frente.",
 ];
 const NAO = [
   "Você procura uma técnica nova de preenchimento. Esta aula é sobre o que fazer quando algo dá errado.",

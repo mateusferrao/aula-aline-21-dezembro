@@ -37,7 +37,7 @@ export function LinhaDoTempo({ tom = "escuro" }: { tom?: "escuro" | "creme" }) {
 export function Historia() {
   return (
     <Secao id="historia" tom="escuro" narrow>
-      <Titulo eyebrow="O caso" destaque="no casamento da própria filha.">
+      <Titulo eyebrow="Aconteceu de verdade" destaque="no casamento da própria filha.">
         Ela queria conseguir passar uma maquiagem
       </Titulo>
 

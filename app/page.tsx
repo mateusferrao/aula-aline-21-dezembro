@@ -1,6 +1,7 @@
 import { TopBar } from "@/components/lp/TopBar";
 import { Hero } from "@/components/lp/Hero";
 import { Dor } from "@/components/lp/Dor";
+import { EmJogo } from "@/components/lp/EmJogo";
 import { Historia } from "@/components/lp/Historia";
 import { SecaoEspecialistas } from "@/components/lp/Especialistas";
 import { Conteudo } from "@/components/lp/Conteudo";
@@ -24,6 +25,7 @@ export default function Page() {
       <main>
         <Hero />
         <Dor />
+        <EmJogo />
         <Historia />
         <SecaoEspecialistas />
         <Conteudo />

@@ -30,8 +30,13 @@ export function Oferta({ id = "oferta" }: { id?: "oferta" | "oferta-2" }) {
         <Reveal className="text-center">
           <span className="text-[12px] font-semibold tracking-[0.22em] text-wine-ink uppercase">Sua inscrição</span>
           <h2 className="mt-4 text-balance font-serif text-[1.9rem] leading-[1.15] text-fg sm:text-[2.4rem]">
-            Quanto vale estudar uma intercorrência <em className="text-wine-ink italic">antes</em> de precisar lidar com uma?
+            Quanto custa não saber o que fazer <em className="text-wine-ink italic">quando a sua paciente precisar?</em>
           </h2>
+          {/* [NEED] Aline confirmar a comparação com o preço de uma seringa. Se não valer, esta linha sai. */}
+          <p className="mx-auto mt-5 max-w-[560px] text-[1.05rem] leading-[1.65] text-fg-soft">
+            A inscrição é {AULA.precoLabel}, menos do que uma seringa. Uma intercorrência mal conduzida custa muito mais, e
+            não só em dinheiro.
+          </p>
         </Reveal>
 
         <Reveal className="mt-10 overflow-hidden rounded-[8px] border border-wine-ink/40 bg-bg-2 shadow-[0_20px_60px_rgba(0,0,0,0.45)]">
