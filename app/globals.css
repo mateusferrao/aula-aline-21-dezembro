@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+/*
+  Design system da aula "72 Horas Depois".
+  Base: marca da Aline (preto quente, marsala, Fraunces + Inter), herdada do repo da live de outubro.
+  Novo nesta página (pesquisa de LPs, 09/12): seções creme alternadas com as escuras, para dar ritmo.
+*/
+:root {
+  color-scheme: dark;
+
+  /* Superfícies escuras: preto quente */
+  --bg: #0c0b0a;
+  --bg-2: #141110;
+  --bg-3: #1b1613;
+  --surface: #221b17;
+
+  /* Texto sobre escuro */
+  --fg: #f5f1ea;
+  --fg-soft: #b3aba2;
+  --fg-faint: #7d756d;
+
+  /* Superfícies claras (seções creme) e texto sobre elas */
+  --cream: #f5f0e8;
+  --cream-2: #ebe3d6;
+  --ink: #1b1613;
+  --ink-soft: #564c45;
+  --ink-line: rgba(27, 22, 19, 0.14);
+
+  /* Marsala (marca) */
+  --wine: #7e1e1c;
+  --wine-hover: #99302c;
+  --wine-ink: #cf8079; /* marsala legível sobre preto: eyebrows, fios */
+  --wine-bright: #b8322c; /* destaque em título e fundo do CTA */
+  --on-wine: #ffffff;
+
+  /* CTA: marsala clareado, texto branco (contraste ~5,6:1) */
+  --cta: #b8322c;
+  --cta-hover: #9f2a25;
+
+  --line: rgba(245, 241, 234, 0.12);
+  --line-soft: rgba(245, 241, 234, 0.07);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
+  --color-bg-3: var(--bg-3);
+  --color-surface: var(--surface);
+  --color-fg: var(--fg);
+  --color-fg-soft: var(--fg-soft);
+  --color-fg-faint: var(--fg-faint);
+  --color-cream: var(--cream);
+  --color-cream-2: var(--cream-2);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-line: var(--ink-line);
+  --color-wine: var(--wine);
+  --color-wine-hover: var(--wine-hover);
+  --color-wine-ink: var(--wine-ink);
+  --color-wine-bright: var(--wine-bright);
+  --color-on-wine: var(--on-wine);
+  --color-cta: var(--cta);
+  --color-cta-hover: var(--cta-hover);
+  --color-line: var(--line);
+  --color-line-soft: var(--line-soft);
+  --font-serif: var(--font-fraunces);
+  --font-sans: var(--font-inter);
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg-soft);
+}
+
+::selection {
+  background: var(--wine);
+  color: var(--on-wine);
+}
+
+/* Foto se dissolvendo no fundo escuro (mesma técnica do repo da live de outubro). */
+.foto-funde-fundo {
+  mask-image:
+    linear-gradient(to right, transparent, black 12%, black 88%, transparent),
+    linear-gradient(to bottom, transparent, black 8%, black 85%, transparent);
+  mask-composite: intersect;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, black 12%, black 88%, transparent),
+    linear-gradient(to bottom, transparent, black 8%, black 85%, transparent);
+  -webkit-mask-composite: source-in;
+}
+
+/* Reveal ao rolar: usado por <Reveal>. */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.6s ease-out,
+    transform 0.6s ease-out;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Mockup do Dossiê: linhas de texto desfocadas (o conteúdo real é do comprador). */
+.dossie-linhas span {
+  display: block;
+  height: 7px;
+  border-radius: 4px;
+  background: rgba(27, 22, 19, 0.16);
+  filter: blur(0.6px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
