@@ -1,4 +1,4 @@
-// Rastreamento da aula "72 Horas Depois": Meta Pixel (navegador), PostHog (eventos e funil) e
+// Rastreamento da aula "Caso Aberto" (antes "72 Horas Depois"; ids internos aula-72h mantidos): Meta Pixel (navegador), PostHog (eventos e funil) e
 // Microsoft Clarity (gravações e heatmap). Modelo: tracking.js da Black Amar Saber, com os furos
 // listados em docs/RASTREAMENTO.md fechados. Dicionário de eventos e propriedades: docs/RASTREAMENTO.md.
 //

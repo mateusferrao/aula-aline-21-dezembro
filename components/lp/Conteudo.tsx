@@ -22,8 +22,9 @@ export function Conteudo() {
         <Reveal className="mt-8 space-y-4 text-[1.05rem] leading-[1.7]">
           <p>Uma fotografia mostra um resultado. Ela não mostra as decisões que levaram até ele.</p>
           <p className="text-ink">
-            Na aula 72 Horas Depois, você acompanha a evolução dessa paciente, entende o que foi observado em cada etapa e
-            o raciocínio por trás de cada decisão da equipe.
+            Na aula Caso Aberto, você acompanha a evolução dessa paciente, entende o que foi observado em cada etapa e
+            o raciocínio por trás de cada decisão da equipe. É isso que eu chamo de Método Sangue-Frio: decidir de
+            cabeça fria quando a intercorrência chega tarde.
           </p>
         </Reveal>
       </div>

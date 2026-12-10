@@ -2,7 +2,8 @@
 // Prévia de outra fase: ?previa=1&data=2026-12-21T19:31 (só muda a tela; o rastreamento segue normal).
 
 export const AULA = {
-  nome: "72 Horas Depois",
+  nome: "Caso Aberto",
+  metodo: "Método Sangue-Frio",
   preco: 67,
   precoLabel: "R$ 67",
   dataLabel: "21 de dezembro · segunda-feira · 20h",

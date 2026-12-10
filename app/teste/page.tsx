@@ -4,7 +4,7 @@ import { PaginaTeste } from "@/components/teste/PaginaTeste";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Teste: você saberia conduzir este caso? · 72 Horas Depois",
+  title: "Teste: você saberia conduzir este caso? · Caso Aberto",
   description:
     "Uma paciente chega 72 horas depois de uma rinomodelação. Faça o teste de 2 minutos e veja o seu perfil de preparo para intercorrências.",
 };

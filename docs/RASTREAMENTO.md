@@ -1,4 +1,4 @@
-# Rastreamento · aula 72h
+# Rastreamento · aula Caso Aberto
 
 Modelo: o rastreamento da amarsaber, adaptado à Ticto e ao Next. Este documento descreve o que está **no código hoje**. Onde algo ainda depende de ID ou acesso, aparece `[NEED]`.
 

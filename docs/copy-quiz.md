@@ -1,4 +1,4 @@
-# Copy do teste (`/teste/`) · 72 Horas Depois
+# Copy do teste (`/teste/`) · Caso Aberto
 
 Perguntas, pontos e perfis ficam em `lib/teste.ts`. A tela fica em `components/teste/Teste.tsx`.
 

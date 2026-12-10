@@ -10,7 +10,7 @@ const PILHA = [
   "Aula ao vivo com a Dra. Aline Filgueiras",
   "Estudo completo do caso clínico, com a equipe que conduziu",
   "Registros da evolução da paciente, dia a dia",
-  "Discussão das decisões tomadas durante o tratamento",
+  "O Método Sangue-Frio: o raciocínio por trás de cada decisão",
   "O desfecho: como terminou a história da mãe da noiva",
   "Dossiê do Caso, com o protocolo usado, por escrito",
   "Tira-dúvidas ao vivo, no fim da aula",
@@ -41,7 +41,7 @@ export function Oferta({ id = "oferta" }: { id?: "oferta" | "oferta-2" }) {
 
         <Reveal className="mt-10 overflow-hidden rounded-[8px] border border-wine-ink/40 bg-bg-2 shadow-[0_20px_60px_rgba(0,0,0,0.45)]">
           <div className="border-b border-line bg-wine px-6 py-3 text-center text-[12.5px] font-semibold tracking-[0.16em] text-on-wine uppercase">
-            72 Horas Depois · {AULA.dataLabel}
+            {AULA.nome} · {AULA.dataLabel}
           </div>
           <div className="p-6 sm:p-9">
             <p className="text-[13px] font-semibold tracking-[0.16em] text-fg uppercase">Ao se inscrever, você recebe</p>

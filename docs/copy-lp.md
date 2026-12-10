@@ -1,6 +1,13 @@
-# Copy da LP · 72 Horas Depois
+# Copy da LP · Caso Aberto
 
 O texto completo está nos componentes (`components/lp/*.tsx`). Este documento registra o que cada dobra diz, por que diz e as alternativas para testar.
+
+**Nomes (10/12):** a aula passa a se chamar **Caso Aberto** (antes "72 Horas Depois") e o que ela ensina é o **Método Sangue-Frio**: o raciocínio por trás de cada decisão, tomada de cabeça fria quando a intercorrência chega tarde.
+- "Caso Aberto": tom de investigação ("eu abro os registros"), combina com o Dossiê e deixa o caso como algo ainda não encerrado.
+- "Sangue-Frio": duplo sentido, calma na crise e o "sangue" da intercorrência vascular. Responde ao medo de travar.
+- "72 horas" continua no texto como fato, não como nome.
+- `[NEED]` Aline aprovar os nomes e checar o registro no INPI antes de investir em mídia. Não verifiquei disponibilidade.
+- Ids internos do rastreamento (`aula-72h`, nomes dos fluxos e tabelas do n8n) ficaram como estavam, para não quebrar a continuidade dos dados.
 
 **Diagnóstico B:** o rascunho da Aline já tinha voz e ângulo. O trabalho foi restaurar essa voz (primeira pessoa, frases curtas, perguntas diretas à colega) e aprofundar a dor. A estrutura dela ficou. O que não tinha fonte virou `[NEED]`, sem número nem promessa inventada.
 

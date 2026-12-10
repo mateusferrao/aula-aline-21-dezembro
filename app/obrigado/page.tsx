@@ -6,7 +6,7 @@ import { AULA } from "@/lib/evento";
 import { SITE, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Inscrição confirmada · 72 Horas Depois",
+  title: "Inscrição confirmada · Caso Aberto",
   robots: { index: false, follow: false },
 };
 

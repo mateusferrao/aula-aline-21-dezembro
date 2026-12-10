@@ -8,7 +8,7 @@ import { withBasePath } from "@/lib/basePath";
 const BULLETS = [
   "Os sinais que fizeram a equipe reconhecer a intercorrência",
   "O que ainda dá para fazer quando a paciente chega dias depois",
-  "As decisões de cada dia, com os registros reais da evolução",
+  "O Método Sangue-Frio: as decisões de cada dia, com os registros reais",
   "Dossiê do caso por escrito, para consultar quando precisar",
   "Tira-dúvidas ao vivo · aula fechada para profissionais da estética",
 ];
@@ -19,7 +19,7 @@ export function Hero() {
     <section id="hero" data-secao="hero" className="relative overflow-hidden bg-bg pt-10 pb-16 sm:pt-16 sm:pb-24">
       <Container className="grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr]">
         <div>
-          <p className="font-serif text-[15px] tracking-[0.2em] text-wine-ink uppercase">Para quem injeta na face</p>
+          <p className="font-serif text-[15px] tracking-[0.2em] text-wine-ink uppercase">Caso Aberto · para quem injeta na face</p>
           <p className="mt-4 max-w-[560px] text-[1.05rem] leading-[1.6] text-fg-soft">
             23h14. A paciente de hoje de manhã manda uma foto. O nariz está arroxeado e ela diz que a dor não passa.
           </p>
@@ -33,8 +33,10 @@ export function Hero() {
               diferença entre um susto e uma necrose: uma marca no rosto de quem confiou em você, e no seu nome.
             </p>
             <p className="text-fg">
-              No dia 21/12, às 20h, eu abro ao vivo um caso real que chegou tarde demais para o protocolo dos primeiros
-              minutos. Mais de 72 horas depois, já com necrose. E mostro cada decisão até o desfecho.
+              No dia 21/12, às 20h, na aula <strong className="font-semibold">Caso Aberto</strong>, eu abro ao vivo um caso
+              real que chegou tarde demais para o protocolo dos primeiros minutos. Mais de 72 horas depois, já com necrose.
+              E mostro o <strong className="font-semibold">Método Sangue-Frio</strong>: como cada decisão foi tomada, de
+              cabeça fria, até o desfecho.
             </p>
           </div>
 

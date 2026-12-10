@@ -1,4 +1,4 @@
-# Pendências · aula 72h
+# Pendências · aula Caso Aberto
 
 Estado em 10/12/2026. Site no ar em https://mateusferrao.github.io/aula-aline-21-dezembro/. Vendas abertas desde 10/12, sem lista de espera. **Sem o link do checkout, todo botão mostra "Inscrições em breve".**
 
@@ -37,7 +37,7 @@ Estado em 10/12/2026. Site no ar em https://mateusferrao.github.io/aula-aline-21
 - [ ] Roteiro dos 6 blocos de "O que vamos estudar" (`components/lp/Conteudo.tsx`).
 - [ ] Dossiê do Caso: conteúdo e nome.
 - [ ] Números da autoridade (11+ anos, 1.000+ alunas).
-- [ ] Nome "72 Horas Depois".
+- [ ] Nomes **Caso Aberto** (aula) e **Método Sangue-Frio** (o que ela ensina): aprovação da Aline e consulta ao INPI.
 - [ ] Duração da aula e se há certificado (fora da página até a resposta).
 - [ ] Texto da Garantia de Presença.
 - [ ] Aviso legal de curso livre e CNPJ ou razão social para o rodapé.

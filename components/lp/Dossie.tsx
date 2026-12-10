@@ -16,7 +16,7 @@ function Mockup() {
   return (
     <div className="relative mx-auto w-full max-w-[340px] rotate-[-2deg] rounded-[4px] bg-[#fbf8f3] p-7 shadow-[0_24px_60px_rgba(27,22,19,0.28)]">
       <p className="text-[10px] font-semibold tracking-[0.22em] text-wine uppercase">Dossiê do caso</p>
-      <p className="mt-2 font-serif text-[1.5rem] leading-tight text-ink">72 Horas Depois</p>
+      <p className="mt-2 font-serif text-[1.5rem] leading-tight text-ink">Caso Aberto</p>
       <p className="mt-1 text-[11px] text-ink-soft">Oclusão vascular após rinomodelação · registro dia a dia</p>
       <div className="mt-5 flex gap-2">
         {["Dia 3", "Dia 4", "Dia 5", "Dia 7"].map((d) => (

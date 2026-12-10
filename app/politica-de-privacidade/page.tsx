@@ -5,8 +5,8 @@ import { withBasePath } from "@/lib/basePath";
 import { whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Política de Privacidade · Aula 72 Horas Depois",
-  description: "Como tratamos seus dados e cookies nas páginas da aula 72 Horas Depois.",
+  title: "Política de Privacidade · Aula Caso Aberto",
+  description: "Como tratamos seus dados e cookies nas páginas da aula Caso Aberto.",
 };
 
 const CONTROLADOR = "Filgueiras Academy (Dra. Aline Filgueiras)";

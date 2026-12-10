@@ -22,15 +22,15 @@ const inter = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "72 Horas Depois · Aula ao vivo com a Dra. Aline Filgueiras · 21/12, 20h",
+  title: "Caso Aberto · Aula ao vivo com a Dra. Aline Filgueiras · 21/12, 20h",
   description:
-    "Aula ao vivo e fechada para profissionais da estética: um caso real de intercorrência vascular que chegou 72 horas depois, contado por quem conduziu. 21 de dezembro, 20h.",
+    "Caso Aberto: aula ao vivo e fechada para profissionais da estética. Um caso real de intercorrência vascular que chegou 72 horas depois e o Método Sangue-Frio, o raciocínio por trás de cada decisão. 21 de dezembro, 20h.",
   // [NEED] trocar pelo subdomínio definitivo da aula.
   metadataBase: new URL("https://alinefilgueiras.com.br"),
   openGraph: {
-    title: "72 Horas Depois · Aula ao vivo com a Dra. Aline Filgueiras",
+    title: "Caso Aberto · Aula ao vivo com a Dra. Aline Filgueiras",
     description:
-      "Se essa paciente chegasse hoje à sua clínica, você saberia conduzir o caso? 21/12, 20h, ao vivo.",
+      "Sua paciente está tendo uma intercorrência vascular. Você sabe o que fazer agora? Caso Aberto, 21/12, 20h, ao vivo.",
     locale: "pt_BR",
     type: "website",
   },
