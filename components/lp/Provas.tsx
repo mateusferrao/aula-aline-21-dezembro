@@ -14,19 +14,38 @@ const DEPOIMENTOS = [
   { src: "depoimento-9.jpg", w: 465, h: 251, alt: "Comentário de aluna: aulas bem explicativas e objetivas, sou iniciante e estou aproveitando muito." },
 ];
 
+// Faixa com rolagem horizontal automática (loop CSS, lista duplicada), na largura da coluna de leitura.
+// Pausa com o mouse em cima, com foco de teclado ou com o dedo na tela. Com "reduzir movimento", vira
+// rolagem manual. Todos os prints ficam com a mesma altura.
+const ALTURA = 320;
+
+function Print({ d, copia = false }: { d: (typeof DEPOIMENTOS)[number]; copia?: boolean }) {
+  const largura = Math.round((ALTURA * d.w) / d.h);
+  return (
+    <li aria-hidden={copia || undefined} className="mr-4 shrink-0 overflow-hidden rounded-[6px] border border-line bg-white" style={{ width: largura, height: ALTURA }}>
+      <Image src={withBasePath(`/images/${d.src}`)} alt={copia ? "" : d.alt} width={d.w} height={d.h} sizes={`${largura * 2}px`} className="h-full w-full object-cover" />
+    </li>
+  );
+}
+
 export function Provas() {
   return (
-    <Secao id="provas" tom="escuro-2">
+    <Secao id="provas" tom="escuro-2" narrow>
       <Titulo eyebrow="Quem já estudou com a Aline" center>
         O que dizem as profissionais que já foram alunas
       </Titulo>
-      <div className="mt-12 columns-1 gap-4 sm:columns-2 lg:columns-3">
-        {DEPOIMENTOS.map((d, i) => (
-          <Reveal key={d.src} delay={(i % 3) * 80} className="mb-4 break-inside-avoid overflow-hidden rounded-[6px] border border-line bg-white">
-            <Image src={withBasePath(`/images/${d.src}`)} alt={d.alt} width={d.w} height={d.h} sizes="(min-width: 1024px) 330px, (min-width: 640px) 45vw, 90vw" className="h-auto w-full" />
-          </Reveal>
-        ))}
-      </div>
+      <Reveal className="mt-12">
+        <div className="faixa" tabIndex={0} aria-label="Prints de mensagens de alunas, em rolagem automática">
+          <ul className="faixa-trilho">
+            {DEPOIMENTOS.map((d) => (
+              <Print key={d.src} d={d} />
+            ))}
+            {DEPOIMENTOS.map((d) => (
+              <Print key={`${d.src}-copia`} d={d} copia />
+            ))}
+          </ul>
+        </div>
+      </Reveal>
       <p className="mt-6 text-center text-[12.5px] text-fg-faint">Prints reais de mensagens enviadas por alunas à Dra. Aline.</p>
     </Secao>
   );

@@ -118,6 +118,33 @@ body {
   filter: blur(0.6px);
 }
 
+/* Faixa de provas: rolagem horizontal automática. O trilho tem a lista duas vezes e anda metade da largura,
+   então o loop não tem emenda (cada item leva a própria margem à direita, sem gap). */
+.faixa {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+}
+.faixa:focus-visible {
+  outline: 2px solid var(--color-fg, #fff);
+  outline-offset: 4px;
+}
+.faixa-trilho {
+  display: flex;
+  width: max-content;
+  animation: faixa-anda 55s linear infinite;
+}
+.faixa:hover .faixa-trilho,
+.faixa:focus-within .faixa-trilho,
+.faixa:active .faixa-trilho {
+  animation-play-state: paused;
+}
+@keyframes faixa-anda {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -130,5 +157,17 @@ body {
   .reveal {
     opacity: 1;
     transform: none;
+  }
+  /* Sem animação: a faixa vira rolagem manual e a cópia da lista some. */
+  .faixa {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .faixa-trilho {
+    animation: none !important;
+  }
+  .faixa-trilho > [aria-hidden="true"] {
+    display: none;
   }
 }
