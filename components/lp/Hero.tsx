@@ -24,7 +24,7 @@ export function Hero() {
             23h14. A paciente de hoje de manhã manda uma foto. O nariz está arroxeado e ela diz que a dor não passa.
           </p>
           <h1 className="mt-5 text-balance font-serif text-[2.3rem] leading-[1.08] font-medium tracking-[-0.015em] text-fg sm:text-[3.25rem]">
-            A pele do nariz da sua paciente começou a mudar de cor.{" "}
+            Sua paciente está tendo uma intercorrência vascular.{" "}
             <em className="text-wine-ink italic">Você sabe o que fazer agora?</em>
           </h1>
           <div className="mt-6 max-w-[580px] space-y-4 text-[1.05rem] leading-[1.65]">

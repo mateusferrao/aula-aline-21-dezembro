@@ -13,7 +13,7 @@ O texto completo está nos componentes (`components/lp/*.tsx`). Este documento r
 | # | Dobra | O que diz | Por quê |
 |---|---|---|---|
 | — | Barra do topo | "Aula fechada para profissionais da estética · 21/12 às 20h · R$ 67", contador real até a abertura ou o fechamento | Preço e data visíveis antes de rolar, como nas 4 LPs pesquisadas. O contador tem prazo real |
-| 1 | Hero | Eyebrow "Para quem injeta na face". Pré: "23h14. A paciente de hoje de manhã manda uma foto. O nariz está arroxeado e ela diz que a dor não passa." H1: "A pele do nariz da sua paciente começou a mudar de cor. *Você sabe o que fazer agora?*" Subtítulo: o tempo joga contra a paciente, "a diferença entre um susto e uma necrose: uma marca no rosto de quem confiou em você, e no seu nome". Depois, a aula como resposta. CTA "Quero estar preparada" | A leitora é colocada dentro da intercorrência na primeira linha. A pergunta é sobre ela, não sobre o caso |
+| 1 | Hero | Eyebrow "Para quem injeta na face". Pré: "23h14. A paciente de hoje de manhã manda uma foto. O nariz está arroxeado e ela diz que a dor não passa." H1: "Sua paciente está tendo uma intercorrência vascular. *Você sabe o que fazer agora?*" (a cena da pré-headline mostra o sintoma; o H1 dá o nome, a palavra que a leitora procura e que o anúncio usa) Subtítulo: o tempo joga contra a paciente, "a diferença entre um susto e uma necrose: uma marca no rosto de quem confiou em você, e no seu nome". Depois, a aula como resposta. CTA "Quero estar preparada" | A leitora é colocada dentro da intercorrência na primeira linha. A pergunta é sobre ela, não sobre o caso |
 | 2 | Dor | "Ninguém faz um preenchimento esperando uma intercorrência. *É por isso que ela te pega despreparada.*" Cena das 23h14: a foto, "Hematoma? Edema? Ou é a circulação?", "enquanto você não sabe, o tempo está passando para ela". Seis falas entre aspas | Cena em hora marcada (padrão ArcoHOF e NEXTEC) e falas no idioma da profissional. A dúvida diante da foto é o ponto mais concreto da dor |
 | 3 | Em jogo *(nova)* | "Uma intercorrência mal conduzida *não termina quando a paciente vai embora.*" Cinco perdas: o rosto da paciente, a reputação, o risco de denúncia ou processo, as noites sem dormir, a mão que hesita. "Agora piora": a paciente que chega 72h depois, de outra profissional. Ponte: "Isso não é exercício de imaginação. Aconteceu com uma aluna minha." CTA "Quero ver como esse caso foi conduzido" | Faz o custo de não saber ficar visível antes da oferta. O pior cenário leva direto ao caso |
 | 4 | Caso | Eyebrow "Aconteceu de verdade". "Ela queria conseguir passar uma maquiagem no casamento da própria filha." Linha do tempo 72h · ~4 dias · 7 dias, sem o desfecho | O caso agora é prova, não porta de entrada. O desfecho continua guardado para a aula |
@@ -34,10 +34,11 @@ Fases da página (`lib/evento.ts`): antes de 11/12, lista de espera no mesmo for
 ## Alternativas para testar
 
 **H1**
-1. *(no ar)* A pele do nariz da sua paciente começou a mudar de cor. Você sabe o que fazer agora?
-2. 23h14. A paciente manda a foto do nariz arroxeado. O que você responde?
-3. Uma intercorrência vascular não escolhe a profissional. Você saberia conduzir a sua?
-4. *(versão 1)* Se essa paciente chegasse hoje à sua clínica, você saberia conduzir o caso?
+1. *(no ar desde 10/12)* Sua paciente está tendo uma intercorrência vascular. Você sabe o que fazer agora?
+2. A pele do nariz da sua paciente começou a mudar de cor. Você sabe o que fazer agora?
+3. 23h14. A paciente manda a foto do nariz arroxeado. O que você responde?
+4. Uma intercorrência vascular não escolhe a profissional. Você saberia conduzir a sua?
+5. *(versão 1)* Se essa paciente chegasse hoje à sua clínica, você saberia conduzir o caso?
 
 **CTA principal**
 1. *(no ar)* Quero estar preparada

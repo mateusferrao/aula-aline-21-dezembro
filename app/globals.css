@@ -70,6 +70,8 @@
 html {
   color-scheme: dark;
   scroll-behavior: smooth;
+  /* A barra do topo é fixa: âncoras (#oferta) param abaixo dela. */
+  scroll-padding-top: 56px;
 }
 
 body {
