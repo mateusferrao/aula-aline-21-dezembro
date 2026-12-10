@@ -53,7 +53,6 @@ utm_source=FB&utm_campaign={{campaign.name}}|{{campaign.id}}&utm_medium={{adset.
 | `lp_oferta_vista` | 30% de `#oferta` na tela | `ViewContent` (R$67, `aula-72h`) |
 | `lp_checkout` | clique no link da Ticto | `ClickCheckout` |
 | `whatsapp_clique` | clique no WhatsApp | `Contact` |
-| `lp_espera_aberta` | abriu o formulário da lista de espera (fase `pre`) | |
 | `lp_teste_inicio`, `lp_teste_pergunta_vista`, `lp_teste_resposta`, `lp_teste_voltar` | teste | `QuizStart` na 1ª resposta |
 | `lp_teste_gate_vista` | tela de nome e WhatsApp | `QuizGate` |
 | `lp_form_inicio`, `lp_form_erro`, `lp_form_abandono` | formulário | |

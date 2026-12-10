@@ -7,8 +7,8 @@ export const AULA = {
   precoLabel: "R$ 67",
   dataLabel: "21 de dezembro · segunda-feira · 20h",
   dataCurta: "21/12 às 20h",
-  // Vendas abrem em 11/12 (horário não definido: meia-noite). [NEED confirmar horário]
-  abreVendasIso: "2026-12-11T00:00:00-03:00",
+  // Vendas abertas em 10/12 (antes era 11/12). Sem lista de espera desde então.
+  abreVendasIso: "2026-12-10T00:00:00-03:00",
   fechaInscricoesIso: "2026-12-21T19:30:00-03:00",
   inicioAulaIso: "2026-12-21T20:00:00-03:00",
 } as const;

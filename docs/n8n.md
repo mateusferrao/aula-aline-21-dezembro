@@ -72,7 +72,7 @@ O site só dispara o `Lead` do navegador depois do `ok:true`. Qualquer outra res
 **Fluxo Lead**
 1. Criar a credencial **`Meta CAPI · Aline`** (tipo Query Auth, nome do parâmetro `access_token`, valor = token da API de Conversões do pixel `2630327520757105`) e escolher no nó da CAPI.
 2. Mandar um lead de teste com `test_event_code` e conferir no Gerenciador de Eventos.
-3. Publicar. Até lá, quem entrar na lista de espera fica na fila do próprio aparelho.
+3. Publicar. Até lá, quem faz o teste fica com o lead na fila do próprio aparelho.
 
 **Fluxo Ticto**
 1. Preencher o nó **Configuração**: token do webhook, códigos das ofertas (aula, gravação, bump) e chave `phc_` do PostHog.

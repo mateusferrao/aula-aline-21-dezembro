@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { TopBar } from "@/components/lp/TopBar";
 import { PaginaTeste } from "@/components/teste/PaginaTeste";
-import { ListaEspera } from "@/components/lp/ListaEspera";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
@@ -16,7 +15,6 @@ export default function TestePage() {
       <TopBar />
       <PaginaTeste />
       <Footer />
-      <ListaEspera />
     </>
   );
 }

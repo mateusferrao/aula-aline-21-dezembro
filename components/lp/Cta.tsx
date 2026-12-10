@@ -4,11 +4,8 @@ import { AULA } from "@/lib/evento";
 import { SITE, whatsappLink } from "@/lib/site";
 import { useFase } from "@/lib/useFase";
 
-export const ABRIR_ESPERA = "abrir-lista-espera";
-
 // Botão principal, igual em toda a página, que muda com a fase:
 //  - vendas: link da Ticto (data-checkout → ClickCheckout + lp_checkout). Sem link configurado: "Em breve".
-//  - pre: abre a lista de espera (mesmo formulário e webhook do teste).
 //  - encerrado: WhatsApp do time (gravação, próxima turma).
 // `posicao` vai no data-cta e vira a propriedade `posicao` dos eventos (qual botão converte).
 export function Cta({
@@ -40,19 +37,6 @@ export function Cta({
       >
         Inscrições encerradas · falar com o time
       </a>
-    );
-  }
-
-  if (fase === "pre") {
-    return (
-      <button
-        type="button"
-        data-cta={`${posicao}_espera`}
-        onClick={() => window.dispatchEvent(new CustomEvent(ABRIR_ESPERA, { detail: { posicao } }))}
-        className={`${base} cursor-pointer`}
-      >
-        Entrar na lista de espera
-      </button>
     );
   }
 

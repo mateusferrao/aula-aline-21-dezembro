@@ -1,21 +1,20 @@
 # Pendências · aula 72h
 
-Estado em 09/12/2026. Site no ar em https://mateusferrao.github.io/aula-aline-21-dezembro/ (fase `pre`, lista de espera até 11/12).
+Estado em 10/12/2026. Site no ar em https://mateusferrao.github.io/aula-aline-21-dezembro/. Vendas abertas desde 10/12, sem lista de espera. **Sem o link do checkout, todo botão mostra "Inscrições em breve".**
 
-## Bloqueiam a venda (até 11/12)
+## Bloqueiam a venda (agora)
 
 - [ ] **Checkout da Ticto** de R$67: link em `NEXT_PUBLIC_CHECKOUT_URL`. Sem ele, o botão mostra "Em breve".
 - [ ] **Pixel e CAPI no Tictools** da oferta da aula (`Purchase`).
 - [ ] **Bump** do Protocolo de Resgate Vascular (R$29,90) na oferta.
 - [ ] **Redirect pós-compra** para `/obrigado/`.
 - [ ] **Link do grupo** da aula em `NEXT_PUBLIC_GRUPO_URL`.
-- [ ] **Horário de abertura** das vendas em 11/12 (hoje: meia-noite, `lib/evento.ts`).
 - [ ] **Parcelamento** que a Ticto vai oferecer (a página não cita parcelas até isso estar definido).
 
 ## n8n (ver `docs/n8n.md`)
 
 - [ ] Token da API de Conversões do pixel `2630327520757105` → credencial `Meta CAPI · Aline`.
-- [ ] Publicar o fluxo Lead (só com o ok do Mateus). Até lá, a lista de espera fica na fila do aparelho.
+- [ ] Publicar o fluxo Lead (só com o ok do Mateus). Até lá, os leads do teste ficam na fila do aparelho.
 - [ ] Token do webhook da Ticto e códigos das ofertas (aula, gravação, bump) no nó Configuração do fluxo Ticto.
 - [ ] Webhook cadastrado na Ticto + compra-teste, reembolso-teste e Pix gerado e não pago, para confirmar os nomes de status.
 - [ ] Publicar o fluxo Ticto.

@@ -14,7 +14,6 @@ import { Provas } from "@/components/lp/Provas";
 import { Faq } from "@/components/lp/Faq";
 import { Fechamento } from "@/components/lp/Fechamento";
 import { StickyBar } from "@/components/lp/StickyBar";
-import { ListaEspera } from "@/components/lp/ListaEspera";
 import { Footer } from "@/components/Footer";
 
 // LP de vendas. Ordem: docs/copy-lp.md. Cada <section data-secao> é medida pelo rastreamento.
@@ -41,7 +40,6 @@ export default function Page() {
       </main>
       <Footer />
       <StickyBar />
-      <ListaEspera />
     </>
   );
 }

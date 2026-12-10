@@ -29,7 +29,7 @@ O texto completo está nos componentes (`components/lp/*.tsx`). Este documento r
 | 15 | Fechamento | "Qual é o melhor momento para estudar uma intercorrência? *Antes que ela aconteça.*" "A próxima mensagem às 23h pode ser da sua paciente." "Te espero no dia 21, às 20h." | Fecha na voz da Aline, com assinatura |
 | — | Rodapé | Aviso legal de curso livre `[NEED texto]`, CNPJ `[NEED]`, política de privacidade | |
 
-Fases da página (`lib/evento.ts`): antes de 11/12, lista de espera no mesmo formulário; de 11/12 até 21/12 às 19h30, venda; depois, "inscrições encerradas" com WhatsApp.
+Fases da página (`lib/evento.ts`): venda aberta desde 10/12 até 21/12 às 19h30; depois, "inscrições encerradas" com WhatsApp. A lista de espera saiu em 10/12.
 
 ## Alternativas para testar
 
